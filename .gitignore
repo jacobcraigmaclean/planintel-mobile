@@ -30,8 +30,14 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# Environment files (InteraCore)
+# Never commit actual env files - use .env.example as template
+.env
+.env.local
+.env.sandbox
+.env.production
+.env.*.local
+!.env.example
 
 # typescript
 *.tsbuildinfo
